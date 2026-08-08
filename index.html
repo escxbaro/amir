@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KN STORE - Premium Digital Services & SMM Provider. Fast, Simple, Reliable Social Media Growth and Digital Subscriptions at competitive prices." />
+  <meta name="keywords" content="KN STORE, SMM services, Instagram Followers, TikTok Followers, YouTube Views, Netflix Subscription, Spotify Premium, Canva Pro, Digital Products" />
+  <meta name="author" content="KN STORE" />
+  
+  <title>KN STORE | Premium Digital Services & SMM</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+  
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow ambient-glow-1"></div>
+  <div class="ambient-glow ambient-glow-2"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="KN STORE Home">
+        <img src="assets/logo.jpg" alt="KN STORE Logo" class="brand-logo-img" />
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="headerAuthWidget">
+          <!-- Populated by AuthModal (Sign In / Account User Pill) -->
+        </div>
+
+        <button class="btn btn-primary btn-sm" onclick="OrderModal.open()">
+          Order Now
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="nav-menu-mobile">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#categories" class="nav-link">Categories</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#contact" class="nav-link">Contact Us</a></li>
+    </ul>
+    <button class="btn btn-primary" style="width: 100%;" onclick="OrderModal.open(); document.getElementById('mobileDrawer').classList.remove('active');">
+      Order Now
+    </button>
+    <div id="mobileAuthWidget">
+      <!-- Populated dynamically by AuthModal based on Auth & Admin state -->
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="section-tag hero-tag">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            Verified Digital Services
+          </div>
+
+          <h1 class="hero-title">
+            Premium Digital Services. <span>Fast. Simple. Reliable.</span>
+          </h1>
+
+          <p class="hero-subtitle" id="heroSubtitleText">
+            Grow your social presence and access premium digital services at competitive prices — all in one place.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">
+              Explore Services
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Contact Us
+            </a>
+          </div>
+
+          <div class="trust-bar">
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Instant Start</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Password Free</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>24/7 WhatsApp Support</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Visual Element -->
+        <div class="hero-visual">
+          <div class="hero-card-preview">
+            <div class="floating-badge floating-badge-1">
+              <div class="badge-icon">✓</div>
+              <div class="badge-text">
+                <span class="badge-val">500+ Orders</span>
+                <span class="badge-lbl">Completed</span>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-2">
+              <div class="badge-icon">⚡</div>
+              <div class="badge-text">
+                <span class="badge-val">&lt; 15 Mins</span>
+                <span class="badge-lbl">Avg. Processing</span>
+              </div>
+            </div>
+
+            <div class="preview-header">
+              <div class="preview-title">
+                <span class="status-dot"></span> Live Orders Queue
+              </div>
+              <span class="live-badge">System Active</span>
+            </div>
+
+            <div class="preview-list">
+              <div class="preview-item">
+                <div class="preview-item-info">
+                  <div class="preview-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
+                  </div>
+                  <div>
+                    <div class="preview-name">Instagram Followers</div>
+                    <div class="preview-sub">1,000 Followers Package</div>
+                  </div>
+                </div>
+                <div class="preview-price">$3.99</div>
+              </div>
+
+              <div class="preview-item">
+                <div class="preview-item-info">
+                  <div class="preview-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>
+                  </div>
+                  <div>
+                    <div class="preview-name">Netflix Premium</div>
+                    <div class="preview-sub">4K UHD • 1 Month</div>
+                  </div>
+                </div>
+                <div class="preview-price">$4.99</div>
+              </div>
+
+              <div class="preview-item">
+                <div class="preview-item-info">
+                  <div class="preview-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                  </div>
+                  <div>
+                    <div class="preview-name">TikTok Views</div>
+                    <div class="preview-sub">10,000 Views Pack</div>
+                  </div>
+                </div>
+                <div class="preview-price">$1.49</div>
+              </div>
+            </div>
+
+            <button class="btn btn-outline-red btn-sm" style="width: 100%; margin-top: 1.5rem; justify-content: center;" onclick="OrderModal.open('ig-followers')">
+              Quick Order Preview
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Categories Section -->
+    <section class="section-padding" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Catalog</div>
+          <h2 class="section-title">Explore Categories</h2>
+          <p class="section-subtitle">Select a category to quickly filter our social growth packages and digital subscriptions.</p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Services Section -->
+    <section class="section-padding" id="services" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Best Sellers</div>
+          <h2 class="section-title">Popular Services</h2>
+          <p class="section-subtitle">All prices are starting placeholder rates and can easily be updated. Click 'Order Now' for live instant options.</p>
+        </div>
+
+        <!-- Filter Bar & Search -->
+        <div class="filter-bar">
+          <div class="filter-tabs">
+            <button class="filter-tab active" data-category="all" onclick="App.filterByCategory('all')">All Services</button>
+            <button class="filter-tab" data-category="instagram" onclick="App.filterByCategory('instagram')">Instagram</button>
+            <button class="filter-tab" data-category="tiktok" onclick="App.filterByCategory('tiktok')">TikTok</button>
+            <button class="filter-tab" data-category="youtube" onclick="App.filterByCategory('youtube')">YouTube</button>
+            <button class="filter-tab" data-category="subscriptions" onclick="App.filterByCategory('subscriptions')">Subscriptions</button>
+            <button class="filter-tab" data-category="digital-tools" onclick="App.filterByCategory('digital-tools')">Digital Tools</button>
+            <button class="filter-tab" data-category="other" onclick="App.filterByCategory('other')">Other</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" class="search-input" placeholder="Search service (e.g. Followers, Netflix)..." oninput="App.handleSearch(event)" />
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid" id="servicesGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-padding" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Simple Process</div>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">Getting started with KN STORE takes less than two minutes. Follow these 3 simple steps.</p>
+        </div>
+
+        <div class="steps-grid" id="howItWorksGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding" id="why-choose-us" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Our Advantages</div>
+          <h2 class="section-title">Why Choose KN STORE?</h2>
+          <p class="section-subtitle">We prioritize speed, security, transparent pricing, and round-the-clock customer satisfaction.</p>
+        </div>
+
+        <div class="advantages-grid" id="advantagesGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section-padding" id="statistics">
+      <div class="container">
+        <div class="stats-banner">
+          <div class="stats-grid" id="statsGrid">
+            <!-- Rendered dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Reviews</div>
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p class="section-subtitle">Real feedback from creators, streamers, and businesses who rely on KN STORE.</p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section-padding" id="faq" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Questions</div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Have questions before ordering? Find quick answers right here.</p>
+        </div>
+
+        <div class="faq-container" id="faqContainer">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Support Section -->
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Main WhatsApp Card -->
+          <div class="contact-card-main">
+            <div class="section-tag" style="background: rgba(37, 211, 102, 0.15); color: #25D366; border-color: rgba(37, 211, 102, 0.3);">
+              🟢 24/7 Live Support
+            </div>
+            <h2 class="contact-main-title">Need Help Choosing a Service?</h2>
+            <p class="contact-main-desc">
+              Contact KN STORE and our support team will help you find the exact package for your social growth or subscription needs.
+            </p>
+
+            <div class="contact-methods">
+              <a href="https://wa.me/96171469839" class="contact-btn contact-whatsapp" target="_blank">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.301-1.127z"/></svg>
+                Chat on WhatsApp (+961 71 469 839)
+              </a>
+
+              <a href="https://t.me/knstore_official" class="contact-btn contact-telegram" target="_blank">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                Telegram Support
+              </a>
+            </div>
+
+            <div style="font-size: 0.85rem; color: var(--text-muted);">
+              💬 WhatsApp Number: <strong>+961 71 469 839</strong> | Avg Response: <strong>&lt; 3 Mins</strong>
+            </div>
+          </div>
+
+          <!-- Quick Contact Form -->
+          <div class="contact-form-wrap">
+            <h3 style="margin-bottom: 1rem;">Send Us a Message</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              Fill out this form and our support team will respond directly via email or phone.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" placeholder="John Doe" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Email or Phone / Handle</label>
+                <input type="text" class="form-control" placeholder="name@example.com or +123..." required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Service Inquired</label>
+                <select class="form-control" style="background: var(--bg-surface);">
+                  <option>Instagram Services</option>
+                  <option>TikTok Services</option>
+                  <option>YouTube Services</option>
+                  <option>Streaming Subscriptions (Netflix, Spotify...)</option>
+                  <option>Canva Pro & Digital Products</option>
+                  <option>Custom Package Order</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Your Message</label>
+                <textarea class="form-control" placeholder="Tell us how we can help you..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Submit Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-disclaimer">
+        ⚠️ <strong>Disclaimer:</strong> KN STORE is an independent digital services provider. We are not officially affiliated with, endorsed by, or sponsored by Instagram, TikTok, YouTube, Netflix, Spotify, Canva, or any other platforms mentioned. All trademarks belong to their respective owners.
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 0.5rem;" aria-label="KN STORE Home">
+            <img src="assets/logo.jpg" alt="KN STORE Logo" class="brand-logo-img footer-logo-img" />
+          </a>
+          <p>Premium Digital Services & SMM Provider. Delivering fast, reliable, and secure social media growth and digital subscription access.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/96171469839" target="_blank">WhatsApp: +961 71 469 839</a></li>
+            <li><a href="https://t.me/knstore_official" target="_blank">Telegram Support</a></li>
+            <li><a href="#contact">Contact Form</a></li>
+            <li><a href="mailto:support@knstore.com">support@knstore.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Legal & Policies</h4>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="App.openLegalModal('privacy')">Privacy Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="App.openLegalModal('terms')">Terms of Service</a></li>
+            <li><a href="javascript:void(0)" onclick="App.openLegalModal('refund')">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© <span id="footerYear">2026</span> KN STORE. All rights reserved.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <span>⚡ Fast Processing</span>
+          <span>🔒 100% Password Free</span>
+          <span>🟢 24/7 Support</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/96171469839?text=Hello%20KN%20Store%2C%20I%20need%20help%20with%20your%20services." 
+     class="floating-whatsapp-btn" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Chat on WhatsApp (+961 71 469 839)">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.301-1.127z"/></svg>
+  </a>
+
+  <!-- Supabase SDK & Modules -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/env.js"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/siteConfig.js"></script>
+  <script src="js/orderModal.js"></script>
+  <script src="js/authModal.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
